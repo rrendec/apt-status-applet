@@ -1,0 +1,6 @@
+{
+  "uuid": "apt-status@local",
+  "name": "APT Update Status",
+  "description": "Shows total and critical APT upgrades in tooltip with severity shield icon",
+  "max-instances": 1
+}

@@ -1,0 +1,5 @@
+Author: paomedia
+URL: https://www.svgrepo.com/svg/362147/shield-warning
+X-svgrepo-license-name: PD
+X-svgrepo-license-URL: https://www.svgrepo.com/page/licensing/#PD
+X-derived-work: yes
