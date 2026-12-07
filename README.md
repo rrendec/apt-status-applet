@@ -13,8 +13,8 @@ counts in a hover tooltip.
 
 * **Zero extra daemons:** Relies solely on Debian's built-in `apt-daily.timer` /
   `apt-daily.service` and unprivileged `apt-get -s dist-upgrade` simulation.
-* **Stamp-driven polling:** Checks `/var/lib/apt/periodic/update-stamp` every 10
-  minutes (`POLL_INTERVAL_SECONDS = 600`) and only spawns `apt-get` when the
+* **Stamp-driven polling:** Checks `/var/lib/apt/periodic/update-stamp` every 1
+  minute (`POLL_INTERVAL_SECONDS = 60`) and only spawns `apt-get` when the
   stamp file's modification timestamp is newer than the last check (or when the
   applet is clicked).
 * **Four visual states:**

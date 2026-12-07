@@ -3,7 +3,7 @@ const Gio = imports.gi.Gio;
 const GLib = imports.gi.GLib;
 const Mainloop = imports.mainloop;
 
-const POLL_INTERVAL_SECONDS = 600; // 10 minutes; checks stamp file first
+const POLL_INTERVAL_SECONDS = 60; // 1 minute; checks stamp file first
 const STAMP_FILE_PATH = "/var/lib/apt/periodic/update-stamp";
 
 // Placeholder icon filenames inside ~/.local/share/cinnamon/applets/apt-status@local/icons/
